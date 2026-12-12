@@ -53,18 +53,18 @@ The bench build compiled and passed host-side checks. Touch alignment, display o
 
 ## Founders Edition
 
-**Three testers. Three numbered displays.**
+**Four testers. Four numbered displays.**
 
-To the original three who kept testing early builds, sending logs and telling me when something didn’t look right, thank you. Your feedback changed what I built. I’m reserving the first three Founders Edition CYDs for you.
+To OnlyFin, BIG_JAKE, frostybyte and valleytech, thank you for testing early builds, sending logs and telling me when something didn’t look right. Your feedback shaped HellzGate. I’m reserving the first four Founders Edition CYDs for you, one each.
 
 — **Hellz**
 
-| Serial | Edition | Reserved for |
-| --- | --- | --- |
-| `HG-CYD-000` | Creator Edition | Hellz |
-| `HG-CYD-001` | Founders Edition | Original beta team |
-| `HG-CYD-002` | Founders Edition | Original beta team |
-| `HG-CYD-003` | Founders Edition | Original beta team |
+| Serial | Edition | Reserved for | Repository |
+| --- | --- | --- | --- |
+| `HG-CYD-001` | Founders Edition | **OnlyFin** | Pending |
+| `HG-CYD-002` | Founders Edition | **BIG_JAKE** | Pending |
+| `HG-CYD-003` | Founders Edition | **frostybyte** | Pending |
+| `HG-CYD-004` | Founders Edition | **valleytech** | Pending |
 
 ---
 
