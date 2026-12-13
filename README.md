@@ -65,7 +65,7 @@ To OnlyFin, BIG_JAKE, Frostbyte and Valleytech Custom Solutions, thank you for t
 | :---: | :---: | :---: |
 | Founders Edition | **OnlyFin** | [GateLink](https://github.com/OnlyFin/GateLink-Releases/tree/main) |
 | Founders Edition | **BIG_JAKE** | [hellzgate-cyd-firmware](https://github.com/Big-Jake44/hellzgate-cyd-firmware) |
-| Founders Edition | **Frostbyte** | Pending |
+| Founders Edition | **Frostbyte** | [FrostBurn](https://github.com/Frostbyte-Builds/FrostBurn) |
 | Founders Edition | **Valleytech Custom Solutions** | Pending |
 
 </div>
