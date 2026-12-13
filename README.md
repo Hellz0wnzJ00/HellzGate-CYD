@@ -59,12 +59,12 @@ To OnlyFin, BIG_JAKE, Frostbyte and Valleytech Custom Solutions, thank you for t
 
 — **Hellz**
 
-| Serial | Edition | Reserved for | Repository |
-| --- | --- | --- | --- |
-| `HG-CYD-001` | Founders Edition | **OnlyFin** | [GateLink](https://github.com/OnlyFin/GateLink-Releases/tree/main) |
-| `HG-CYD-002` | Founders Edition | **BIG_JAKE** | [hellzgate-cyd-firmware](https://github.com/Big-Jake44/hellzgate-cyd-firmware) |
-| `HG-CYD-003` | Founders Edition | **Frostbyte** | Pending |
-| `HG-CYD-004` | Founders Edition | **Valleytech Custom Solutions** | Pending |
+| Edition | Reserved for | Repository |
+| --- | --- | --- |
+| Founders Edition | **OnlyFin** | [GateLink](https://github.com/OnlyFin/GateLink-Releases/tree/main) |
+| Founders Edition | **BIG_JAKE** | [hellzgate-cyd-firmware](https://github.com/Big-Jake44/hellzgate-cyd-firmware) |
+| Founders Edition | **Frostbyte** | Pending |
+| Founders Edition | **Valleytech Custom Solutions** | Pending |
 
 ---
 
