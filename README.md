@@ -49,7 +49,7 @@ Check the board label and both controllers before buying. Two displays can look 
 
 The 0.2 design puts start, stop and mode selection under **Survey**. **Nodes** shows which boards are reporting. Use the panel only for authorized surveys.
 
-The bench build compiled and passed host-side checks. Touch alignment, display output, reconnects and live commands still need hardware testing. The walkthrough uses the wired M1 v0.8.4 beta interface. Compatibility with newer versions is unconfirmed.
+The bench build compiled and passed host-side checks. Touch alignment, display output, reconnects and live commands still need hardware testing. The walkthrough uses the M1 interface in HellzGate firmware v0.8.4 Beta for the I²C cluster. Compatibility with newer versions is unconfirmed.
 
 ## Founders Edition
 
